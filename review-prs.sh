@@ -3,7 +3,7 @@
 # deps: gh, jq, column(optional), curl(optional for --all)
 set -euo pipefail
 
-USER="msasaki666"
+USER="motoakidev"
 FORMAT="table"             # table|tsv|md
 EXTRA_QUERY=""             # e.g. "-is:draft"
 ALL_PAGES="false"          # --all: fetch all pages via curl (needs GH_TOKEN)
@@ -16,7 +16,7 @@ Usage:
   review-prs.sh [options] --repo OWNER/NAME [--repo OWNER/NAME]...
 
 Options:
-  --user USER               指名レビュー先（既定: msasaki666）
+  --user USER               指名レビュー先（既定: motoakidev）
   --repo OWNER/NAME         対象repo（複数指定可, OR条件）※必須
   --extra "QUERY_PART"      追加フィルタ（例: "-is:draft"）
   --format table|tsv|md     出力形式（既定: table）
@@ -26,13 +26,13 @@ Options:
   -h, --help                このヘルプ
 
 Examples:
-  ./review-prs.sh --repo msasaki666/hoge --repo msasaki666/fuga
-  ./review-prs.sh --repo msasaki666/some --extra "-is:draft"
-  ./review-prs.sh --repo msasaki666/hoge --include-reviewing
-  ./review-prs.sh --repo msasaki666/hoge --include-my-pr
-  ./review-prs.sh --repo msasaki666/hoge --include-reviewing --include-my-pr
-  FORMAT=md ./review-prs.sh --repo msasaki666/hoge --repo msasaki666/fuga
-  export GH_TOKEN=ghp_xxx...; ./review-prs.sh --all --repo msasaki666/fuga
+  ./review-prs.sh --repo motoakidev/hoge --repo motoakidev/fuga
+  ./review-prs.sh --repo motoakidev/some --extra "-is:draft"
+  ./review-prs.sh --repo motoakidev/hoge --include-reviewing
+  ./review-prs.sh --repo motoakidev/hoge --include-my-pr
+  ./review-prs.sh --repo motoakidev/hoge --include-reviewing --include-my-pr
+  FORMAT=md ./review-prs.sh --repo motoakidev/hoge --repo motoakidev/fuga
+  export GH_TOKEN=ghp_xxx...; ./review-prs.sh --all --repo motoakidev/fuga
 USAGE
 }
 

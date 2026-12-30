@@ -70,12 +70,12 @@ Zsh-specific features:
 [review-prs.sh](review-prs.sh): Lists GitHub PRs awaiting review
 ```bash
 ./review-prs.sh --repo OWNER/NAME [--repo OWNER/NAME]...
-./review-prs.sh --repo msasaki666/hoge --format md
-./review-prs.sh --all --repo msasaki666/fuga  # Fetch all pages (requires GH_TOKEN)
+./review-prs.sh --repo motoakidev/hoge --format md
+./review-prs.sh --all --repo motoakidev/fuga  # Fetch all pages (requires GH_TOKEN)
 ```
 
 Options:
-- `--reviewer USER`: Specify reviewer (default: msasaki666)
+- `--reviewer USER`: Specify reviewer (default: motoakidev)
 - `--repo OWNER/NAME`: Target repository (can specify multiple)
 - `--extra "QUERY"`: Additional filter (e.g., "-is:draft")
 - `--format table|tsv|md`: Output format
